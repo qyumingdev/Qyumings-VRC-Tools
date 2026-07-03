@@ -48,35 +48,35 @@ namespace QyuDev
                 },
                 {
                     TextKey.TargetObjectLabel,
-                    new LocalizedText("대상 오브젝트", "Target Object", "対象オブジェクト")
+                    new LocalizedText("대상 게임 오브젝트", "Target GameObject", "対象ゲームオブジェクト")
                 },
                 {
                     TextKey.TargetObjectTooltip,
                     new LocalizedText(
-                        "BlendShape Mix를 새 Basis로 적용할 GameObject를 지정합니다.",
-                        "Assign the GameObject whose BlendShape Mix will be applied as the new Basis.",
-                        "BlendShape Mix を新しい Basis に適用する GameObject を指定します。")
+                        "블렌드 셰이프 조합을 새 기준 형태로 적용할 게임 오브젝트를 지정합니다.",
+                        "Assign the GameObject whose BlendShape mix will be applied as the new basis.",
+                        "ブレンドシェイプの組み合わせを新しい基準形状として適用するゲームオブジェクトを指定します。")
                 },
                 {
                     TextKey.BlendShapeCountFormat,
                     new LocalizedText(
-                        "BlendShape 개수: {0}",
+                        "블렌드 셰이프 수: {0}",
                         "BlendShape Count: {0}",
-                        "BlendShape 数: {0}")
+                        "ブレンドシェイプ数: {0}")
                 },
                 {
                     TextKey.BlendShapeCountNoMesh,
                     new LocalizedText(
-                        "BlendShape 개수: Mesh 없음",
+                        "블렌드 셰이프 수: 메시가 없습니다.",
                         "BlendShape Count: Mesh missing",
-                        "BlendShape 数: Mesh なし")
+                        "ブレンドシェイプ数: メッシュがありません。")
                 },
                 {
                     TextKey.Intro,
                     new LocalizedText(
-                        "대상 오브젝트의 현재 BlendShape 상태를 새 Basis로 적용합니다.\n새 Mesh 에셋이 생성됩니다.",
-                        "Applies the target object's current BlendShape state as a new Basis.\nA new Mesh asset will be created.",
-                        "対象オブジェクトの現在の BlendShape 状態を新しい Basis に適用します。\n新しい Mesh アセットを作成します。")
+                        "대상 게임 오브젝트의 현재 블렌드 셰이프 상태를 새 기준 형태로 적용합니다.\n새 메시 에셋이 생성됩니다.",
+                        "Applies the target GameObject's current BlendShape state as a new basis.\nA new Mesh asset will be created.",
+                        "対象ゲームオブジェクトの現在のブレンドシェイプ状態を新しい基準形状として適用します。\n新しいメッシュアセットを作成します。")
                 },
                 {
                     TextKey.ThresholdLabel,
@@ -85,9 +85,9 @@ namespace QyuDev
                 {
                     TextKey.ThresholdTooltip,
                     new LocalizedText(
-                        "이 값 이하의 delta는 '영향 없음'으로 판정합니다.",
+                        "이 값 이하의 델타는 '영향 없음'으로 판정합니다.",
                         "Deltas at or below this value are treated as unaffected.",
-                        "この値以下の delta は影響なしとして扱います。")
+                        "この値以下のデルタは影響なしとして扱います。")
                 },
                 {
                     TextKey.DenoiseLabel,
@@ -99,9 +99,9 @@ namespace QyuDev
                 {
                     TextKey.DenoiseTooltip,
                     new LocalizedText(
-                        "이 값 이하의 미세한 delta는 적용 전에 0으로 정리합니다.",
+                        "이 값 이하의 미세한 델타는 적용 전에 0으로 설정합니다.",
                         "Tiny deltas at or below this value are snapped to zero before baking.",
-                        "この値以下の小さな delta を適用前に 0 に整理します。")
+                        "この値以下の小さなデルタは適用前に 0 に設定します。")
                 },
                 {
                     TextKey.ApplyButton,
@@ -114,41 +114,41 @@ namespace QyuDev
                 {
                     TextKey.NoObjectWarning,
                     new LocalizedText(
-                        "대상 오브젝트를 지정해주세요.",
+                        "대상 게임 오브젝트를 지정해주세요.",
                         "Please assign a target object.",
-                        "対象オブジェクトを指定してください。")
+                        "対象ゲームオブジェクトを指定してください。")
                 },
                 {
                     TextKey.NoSkinnedMeshRendererWarning,
                     new LocalizedText(
-                        "대상 오브젝트에 SkinnedMeshRenderer가 없습니다.",
+                        "대상 게임 오브젝트에 SkinnedMeshRenderer 컴포넌트가 없습니다.",
                         "The target object does not have a SkinnedMeshRenderer.",
-                        "対象オブジェクトに SkinnedMeshRenderer がありません。")
+                        "対象ゲームオブジェクトに SkinnedMeshRenderer コンポーネントがありません。")
                 },
                 {
                     TextKey.NoMeshError,
-                    new LocalizedText("Mesh가 없습니다.", "Mesh is missing.", "Mesh がありません。")
+                    new LocalizedText("메시가 없습니다.", "Mesh is missing.", "メッシュがありません。")
                 },
                 {
                     TextKey.NoBlendShapeError,
                     new LocalizedText(
-                        "BlendShape가 없습니다.",
+                        "블렌드 셰이프가 없습니다.",
                         "No BlendShapes found.",
-                        "BlendShape がありません。")
+                        "ブレンドシェイプがありません。")
                 },
                 {
                     TextKey.UndoName,
                     new LocalizedText(
-                        "BlendShape Mix를 Basis로 적용",
+                        "블렌드 셰이프 조합을 기준 형태로 적용",
                         "Apply BlendShape Mix as Basis",
-                        "BlendShape Mix を Basis に適用")
+                        "ブレンドシェイプの組み合わせを基準形状に適用")
                 },
                 {
                     TextKey.DoneLog,
                     new LocalizedText(
-                        "완료: BlendShape Mix가 새 Basis로 적용되었습니다.\n  노이즈 정리: 버텍스 {0}개\n  저장: {1}",
+                        "완료: 블렌드 셰이프 조합이 새 기준 형태로 적용되었습니다.\n  노이즈 제거: 버텍스 {0}개\n  저장: {1}",
                         "Done: Applied the BlendShape Mix as the new Basis.\n  Denoised vertices: {0}\n  Saved: {1}",
-                        "完了: BlendShape Mix を新しい Basis に適用しました。\n  ノイズ除去: {0} 頂点\n  保存先: {1}")
+                        "完了: ブレンドシェイプの組み合わせを新しい基準形状として適用しました。\n  ノイズ除去: {0} 頂点\n  保存先: {1}")
                 }
             };
 

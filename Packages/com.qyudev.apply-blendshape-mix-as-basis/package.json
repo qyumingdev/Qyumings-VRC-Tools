@@ -1,11 +1,11 @@
 {
   "name": "com.qyudev.apply-blendshape-mix-as-basis",
   "displayName": "Apply BlendShape Mix as Basis",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "unity": "2022.3",
   "description": "Unity editor tool for baking the current BlendShape mix into a new mesh basis.",
   "license": "MIT",
-  "url": "https://github.com/qyumingdev/Qyumings-VRC-Tools/releases/download/1.0.0/com.qyudev.apply-blendshape-mix-as-basis-1.0.0.zip",
+  "url": "https://github.com/qyumingdev/Qyumings-VRC-Tools/releases/download/1.0.1/com.qyudev.apply-blendshape-mix-as-basis-1.0.1.zip",
   "author": {
     "name": "Qyuming",
     "email": "workawayvrc@gmail.com",
