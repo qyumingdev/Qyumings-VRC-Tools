@@ -6,22 +6,6 @@ Unity와 VRChat 아바타 작업 흐름을 위한 Qyuming의 툴 모음입니다
 
 리스트 페이지는 여기에서 열 수 있습니다: [Qyuming's VRC Tools](https://qyumingdev.github.io/Qyumings-VRC-Tools/).
 
-## VCC 설치
-
-리스트 페이지를 열고 **Add to VCC**를 누르세요:
-
-```text
-https://qyumingdev.github.io/Qyumings-VRC-Tools/
-```
-
-또는 **VRChat Creator Companion > Settings > Packages > Add Repository**에 아래 리스트 URL을 추가하세요:
-
-```text
-https://qyumingdev.github.io/Qyumings-VRC-Tools/index.json
-```
-
-그 다음 VCC에서 프로젝트를 열고 **Manage Project**를 선택한 뒤, 패키지 목록에서 **Apply BlendShape Mix as Basis**를 추가하세요.
-
 ## 패키지
 
 ### Apply BlendShape Mix as Basis
