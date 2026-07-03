@@ -1,0 +1,15 @@
+{
+  "name": "Qyuming's VRC Tools",
+  "id": "com.qyumingdev.vrctools",
+  "url": "https://qyumingdev.github.io/Qyumings-VRC-Tools/index.json",
+  "author": {
+    "name": "Qyuming",
+    "email": "workawayvrc@gmail.com",
+    "url": "https://github.com/qyumingdev"
+  },
+  "description": "A collection of Qyuming's tools for Unity and VRChat avatar workflows.",
+  "bannerUrl": "banner.png",
+  "githubRepos": [
+    "qyumingdev/Qyumings-VRC-Tools"
+  ]
+}
