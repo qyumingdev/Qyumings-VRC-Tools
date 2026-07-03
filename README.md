@@ -4,6 +4,8 @@ A collection of Qyuming's tools for Unity and VRChat avatar workflows.
 
 Open the listing page here: [Qyuming's VRC Tools](https://qyumingdev.github.io/Qyumings-VRC-Tools/).
 
+X: [@QyumingVRC](https://x.com/QyumingVRC)
+
 ## VCC Installation
 
 Open the listing page and press **Add to VCC**:

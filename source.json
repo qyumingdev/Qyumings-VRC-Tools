@@ -8,6 +8,10 @@
     "url": "https://github.com/qyumingdev"
   },
   "description": "A collection of Qyuming's tools for Unity and VRChat avatar workflows.",
+  "infoLink": {
+    "text": "X",
+    "url": "https://x.com/QyumingVRC"
+  },
   "bannerUrl": "banner.png",
   "githubRepos": [
     "qyumingdev/Qyumings-VRC-Tools"
